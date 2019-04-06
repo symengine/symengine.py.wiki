@@ -9,3 +9,5 @@
 5. Tag a release in symengine/symengine.py 
 
 6. Tag a release in symengine/symengine-wheels
+
+7. Upload the wheels and sdist in symengine/symengine-wheels to PyPI
